@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Load default Spring Boot logging -->
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+
+    <!-- Read application name -->
+    <springProperty scope="context"
+                    name="appName"
+                    source="spring.application.name"/>
+
+    <!-- Loki Appender -->
+    <appender name="LOKI"
+              class="com.github.loki4j.logback.Loki4jAppender">
+
+        <!-- Loki HTTP endpoint -->
+        <http>
+            <url>http://localhost:3100/loki/api/v1/push</url>
+        </http>
+
+        <!-- Log format -->
+        <format>
+
+            <!-- Labels for Loki -->
+            <label>
+                <pattern>
+                    application=${appName},
+                    host=${HOSTNAME},
+                    level=%level
+                </pattern>
+            </label>
+
+            <!-- Actual log message -->
+            <message>
+                <pattern>${FILE_LOG_PATTERN}</pattern>
+            </message>
+
+            <!-- Keep logs ordered -->
+            <sortByTime>true</sortByTime>
+
+        </format>
+    </appender>
+
+    <!-- Root logger -->
+    <root level="INFO">
+        <appender-ref ref="LOKI"/>
+    </root>
+
+</configuration>

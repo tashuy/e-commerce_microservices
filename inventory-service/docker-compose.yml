@@ -1,0 +1,15 @@
+version: "3.9"  # version '4' is deprecated; use 3.9 instead
+
+services:
+  mysql:
+    image: mysql:8.3.0
+    container_name: inventory-service-mysql
+    restart: always
+    ports:
+      - "3316:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: mysql
+        # ✅ creates your DB automatically
+    volumes:
+      - ./docker/mysql/data:/var/lib/mysql
+      - ./mysql/init.sql:/docker-entrypoint-initdb.d/init.sql

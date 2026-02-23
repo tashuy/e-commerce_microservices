@@ -1,0 +1,34 @@
+{
+  "type": "record",
+  // This means the data is an object (like a Java class or POJO)
+
+  "name": "OrderPlacedEvent",
+  // Name of the Avro record (similar to class name)
+
+  "namespace": "com.example.microservice.order_service.event",
+  // Package name where this event logically belongs
+  // Helps avoid name conflicts
+
+  "fields": [
+    {
+      "name": "orderNumber",
+      "type": "string"
+      // Order ID / Order number of the placed order
+    },
+    {
+      "name": "email",
+      "type": "string"
+      // Email address of the customer
+    },
+    {
+      "name": "firstName",
+      "type": "string"
+      // Customer's first name
+    },
+    {
+      "name": "lastName",
+      "type": "string"
+      // Customer's last name
+    }
+  ]
+}

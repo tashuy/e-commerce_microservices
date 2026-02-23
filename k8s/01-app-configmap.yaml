@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: microservices
+data:
+  PRODUCT_MONGODB_URL: mongodb://root:password@mongo:27017/product-service?authSource=admin
+  ORDER_DATASOURCE_URL: jdbc:mysql://mysql-order:3306/order_service?createDatabaseIfNotExist=true
+  INVENTORY_DATASOURCE_URL: jdbc:mysql://mysql-inventory:3306/inventory_service?createDatabaseIfNotExist=true
+  INVENTORY_URL: http://inventory-service:8082
+  KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+  SCHEMA_REGISTRY_URL: http://schema-registry:8081
+  JWT_ISSUER_URI: http://keycloak:8080/realms/spring-microservices-security-realm
+  PRODUCT_SERVICE_URL: http://product-service:8080
+  ORDER_SERVICE_URL: http://order-service:8081
+  INVENTORY_SERVICE_URL: http://inventory-service:8082
+  NOTIFICATION_SERVICE_URL: http://notification-service:8083

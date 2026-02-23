@@ -1,0 +1,12 @@
+server:
+  http_listen_port: 3200
+
+distributor:
+  receivers:                #Tempo receives traces in Zipkin format
+    zipkin:
+
+storage:
+  trace:
+    backend: local               #Traces are stored locally on disk (not cloud)
+    local:
+      path: /tmp/tempo/blocks                 #Folder where trace data is saved

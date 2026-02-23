@@ -1,0 +1,24 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.4.12)
+
+2026-02-22T11:24:30.895+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] c.e.m.api_gateway.ApiGatewayApplication  : Starting ApiGatewayApplication v0.0.1-SNAPSHOT using Java 23.0.1 with PID 26692 (C:\Users\tashu\Microservices\api-gateway\target\api-gateway-0.0.1-SNAPSHOT.jar started by tashu in C:\Users\tashu\Microservices)
+2026-02-22T11:24:30.912+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] c.e.m.api_gateway.ApiGatewayApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-02-22T11:24:38.458+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f8dd6f28-6070-3fa7-9629-3197f8ec9852
+2026-02-22T11:24:45.800+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9000 (http)
+2026-02-22T11:24:45.917+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-22T11:24:45.921+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-02-22T11:24:46.171+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-02-22T11:24:46.182+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 14976 ms
+2026-02-22T11:25:05.486+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2026-02-22T11:25:09.725+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9000 (http) with context path '/'
+2026-02-22T11:25:09.839+05:30  INFO 26692 --- [api-gateway] [           main] [                                                 ] c.e.m.api_gateway.ApiGatewayApplication  : Started ApiGatewayApplication in 42.567 seconds (process running for 45.579)
+2026-02-22T11:25:10.146+05:30  INFO 26692 --- [api-gateway] [nio-9000-exec-1] [                                                 ] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-22T11:25:10.148+05:30  INFO 26692 --- [api-gateway] [nio-9000-exec-1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-22T11:25:10.157+05:30  INFO 26692 --- [api-gateway] [nio-9000-exec-1] [                                                 ] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms

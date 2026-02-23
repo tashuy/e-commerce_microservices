@@ -1,0 +1,15 @@
+
+
+services:
+  mongodb:  # Define MongoDB container
+    image: mongo:7.0.5  # Use MongoDB 7.0.5 image
+    container_name: mongodb  # Name of the container
+    ports:
+      - "27017:27017"  # Map host port to container port
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root  # Admin username
+      MONGO_INITDB_ROOT_PASSWORD: password  # Admin password
+      MONGO_INITDB_DATABASE: product-service  # Default database to create
+    volumes:
+      - ./data:/data/db  # dats is stored in the container when the container stops the data is lost so to store it we use volume
+                    #Maps a local folder (./data) to the container’s MongoDB data directory (/data/db).
